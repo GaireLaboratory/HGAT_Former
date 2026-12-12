@@ -1,0 +1,32 @@
+# Weights and outputs (too large for git; publish via Releases / Hugging Face)
+*.hdf5
+*.h5
+*.keras
+checkpoints/*
+!checkpoints/README.md
+train_outputs*/
+test_outputs*/
+results/
+predictions/
+
+# Data
+data/
+Test_data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+*_env/
+.venv/
+venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

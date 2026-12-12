@@ -1,0 +1,3 @@
+image,mask
+data/test/img/A549_bf_cell_1.png,data/test/msk/A549_bf_cell_1.png
+data/test/img/U2OS_rms_cell_2.png,data/test/msk/U2OS_rms_cell_2.png

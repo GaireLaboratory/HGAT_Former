@@ -1,0 +1,7 @@
+tensorflow>=2.10,<2.16
+numpy<2
+scipy
+opencv-python
+h5py
+huggingface_hub
+pytest
