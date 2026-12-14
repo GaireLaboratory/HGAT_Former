@@ -14,6 +14,7 @@ setup(
         "huggingface_hub",
     ],
     author="Shahin Alom",
+    author_email="malom1@aggies.ncat.edu, skgaire@ncat.edu, ashahin200@gmail.com",
     description="HGAT-Former: a hybrid CNN-Transformer for nuclei segmentation in label-free csPWS microscopy.",
     url="https://github.com/<your-github-username>/HGAT-Former",
     license="MIT",
