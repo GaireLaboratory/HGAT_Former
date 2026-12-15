@@ -58,11 +58,12 @@ Two checkpoints are released. They share the same architecture and differ only i
 | **HGAT-Former (recommended)** | Focal + Dice + NC3 | `weight_focal_dice_nc3_HGAT-Former.hdf5` |
 | HGAT-Former (Focal) | Focal | `weight_focal_HGAT-Former.hdf5` |
 
-Download them from <!-- TODO: link --> [Hugging Face](https://huggingface.co/<your-hf-username>/HGAT-Former) or the [GitHub Releases page](https://github.com/<your-github-username>/HGAT-Former/releases), and place them in `checkpoints/`. The files are about 141 MB each, which is over GitHub's 100 MB file limit, so they are not stored in the repository itself.
+Download them from <!-- TODO: link --> [Hugging Face](https://huggingface.co/<your-hf-username>/HGAT-Former) or the [GitHub Releases page](https://github.com/<your-github-username>/HGAT-Former/releases), and place them in `checkpoints/`. 
+The files are about 141 MB each.
 
 ### 2. Preparing images
 
-HGAT-Former expects single-channel 8-bit csPWS feature images. The released models were trained on 512 × 512 patches cut from 1024 × 1024 images at 120 nm per pixel. Masks are 8-bit images in which nuclei are bright (pixels above 25 are foreground).
+HGAT-Former expects single-channel 8-bit csPWS feature images. The released models were trained on 512 × 512 patches cut from 1024 × 1024 images at 120 nm per pixel. Masks are 8-bit images in which nuclei are bright.
 
 ```
 data/test/
@@ -167,7 +168,7 @@ This code is released under the [MIT License](LICENSE). <!-- TODO: confirm licen
 ## Acknowledgements
 
 <!-- TODO: funding (e.g., NSF award number) and collaborators who provided csPWS data. -->
-GCT follows Yang *et al.*, "Gated Channel Transformation for Visual Recognition," CVPR 2020.
+We want to 
 
 ## Contact
 
