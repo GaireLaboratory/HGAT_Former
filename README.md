@@ -55,8 +55,8 @@ Two checkpoints are released. They share the same architecture and differ only i
 
 | Checkpoint | Training loss | File |
 |:---|:---|:---|
-| **HGAT-Former (recommended)** | Focal + Dice + NC3 | `weight_focal_dice_nc3_hyformer.hdf5` |
-| HGAT-Former (Focal) | Focal | `weight_focal_hyformer.hdf5` |
+| **HGAT-Former (recommended)** | Focal + Dice + NC3 | `weight_focal_dice_nc3_HGAT-Former.hdf5` |
+| HGAT-Former (Focal) | Focal | `weight_focal_HGAT-Former.hdf5` |
 
 Download them from <!-- TODO: link --> [Hugging Face](https://huggingface.co/<your-hf-username>/HGAT-Former) or the [GitHub Releases page](https://github.com/<your-github-username>/HGAT-Former/releases), and place them in `checkpoints/`. The files are about 141 MB each, which is over GitHub's 100 MB file limit, so they are not stored in the repository itself.
 
@@ -78,7 +78,7 @@ Images do not need to be 512 × 512: the image is padded if smaller, and larger 
 import cv2
 from hgatformer import create_model_from_pretrained, segment_image
 
-model = create_model_from_pretrained("checkpoints/weight_focal_dice_nc3_hyformer.hdf5")
+model = create_model_from_pretrained("checkpoints/weight_focal_dice_nc3_HGAT-Former.hdf5")
 # or, from Hugging Face:
 # model = create_model_from_pretrained("hf_hub:<your-hf-username>/HGAT-Former")
 
@@ -99,7 +99,7 @@ Segment a folder of images (no ground truth):
 
 ```bash
 python scripts/predict.py \
-    --weights checkpoints/weight_focal_dice_nc3_hyformer.hdf5 \
+    --weights checkpoints/weight_focal_dice_nc3_HGAT-Former.hdf5 \
     --input data/new_images --output_dir predictions --save_images
 ```
 
@@ -107,7 +107,7 @@ Evaluate against ground-truth masks:
 
 ```bash
 python scripts/evaluate.py \
-    --weights checkpoints/weight_focal_dice_nc3_hyformer.hdf5 \
+    --weights checkpoints/weight_focal_dice_nc3_HGAT-Former.hdf5 \
     --image_dir data/test/img --mask_dir data/test/msk \
     --threshold 0.5 --output_dir results --save_images
 ```
