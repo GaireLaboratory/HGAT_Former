@@ -58,7 +58,7 @@ Two checkpoints are released. They share the same architecture and differ only i
 | **HGAT-Former (recommended)** | Focal + Dice + NC3 | `weight_focal_dice_nc3_HGAT-Former.hdf5` |
 | HGAT-Former (Focal) | Focal | `weight_focal_HGAT-Former.hdf5` |
 
-Download them from <!-- TODO: link --> [Hugging Face](https://huggingface.co/<your-hf-username>/HGAT-Former) or the [GitHub Releases page](https://github.com/<your-github-username>/HGAT-Former/releases), and place them in `checkpoints/`. 
+Download them from <!-- TODO: link --> [Hugging Face](https://huggingface.co/malom1/HGAT-Former) and place them in `checkpoints/`. 
 The files are about 141 MB each.
 
 ### 2. Preparing images
