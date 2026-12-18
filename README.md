@@ -130,12 +130,22 @@ python scripts/evaluate.py \
 
 ## Results
 
-<!-- TODO: fill in with the paper's test-set numbers (fixed threshold 0.5, 42 test images). -->
+# Loss Function Comparison for HGAT-Former model
 
-| Model | IoU | Dice | Sensitivity | Specificity | HD (µm) |
-|:---|---:|---:|---:|---:|---:|
-| HGAT-Former (Focal + Dice + NC3) | – | – | – | – | – |
-| HGAT-Former (Focal) | – | – | – | – | – |
+
+| Loss | IoU | Dice | Sensitivity | Specificity | HD (µm) | Pixel Acc. | Balanced Acc. |
+|:---|---:|---:|---:|---:|---:|---:|---:|
+| BCE | 0.816 | 0.893 | 0.921 | 0.982 | 5.231 | 0.983 | 0.953 |
+| Focal | 0.825 | 0.908 | 0.918 | 0.982 | 5.115 | 0.983 | 0.952 |
+| Dice | 0.821 | 0.904 | 0.928 | 0.984 | 6.096 | 0.981 | 0.950 |
+| IoU | 0.815 | 0.906 | 0.925 | 0.982 | 5.323 | 0.982 | 0.949 |
+| BCE + Dice | 0.833 | 0.904 | 0.920 | 0.985 | 4.460 | 0.982 | 0.953 |
+| BCE + IoU | 0.832 | 0.912 | 0.916 | 0.987 | 4.575 | 0.983 | 0.950 |
+| Focal + Dice | 0.841 | 0.916 | 0.917 | 0.986 | 5.400 | 0.983 | 0.952 |
+| Focal + IoU | 0.834 | 0.912 | 0.911 | 0.982 | 4.718 | 0.984 | 0.950 |
+| BCE + Focal + Dice + IoU | 0.840 | 0.913 | 0.913 | 0.981 | 4.585 | 0.985 | 0.964 |
+| NC3 | 0.823 | 0.903 | 0.911 | 0.983 | 11.950 | 0.979 | 0.953 |
+| **Focal + Dice + NC3** | **0.849** | **0.927** | **0.942** | **0.989** | **3.139** | **0.989** | **0.965** |
 
 ## Repository structure
 
@@ -167,12 +177,16 @@ This code is released under the [MIT License](LICENSE). <!-- TODO: confirm licen
 
 ## Acknowledgements
 
-<!-- TODO: funding (e.g., NSF award number) and collaborators who provided csPWS data. -->
-We want to 
+This work was supported in part by the U.S. National Science Foundation (Grant No. 2504331) and the 
+National Institutes of Health (Grant Nos. U54CA268084 and R01CA225002). The funding body 
+had no role in study design, data collection and analysis, or manuscript preparation. 
+The authors thank all current and former members of the Backman Laboratory who helped in collecting 
+the data used in this study.  The authors specifically thank Dr. Ali Daneshkhah for 
+generating the initial ground-truth annotations.
 
 ## Contact
 
-For questions, open an issue or email Shahin Alom (`<your-email>`). <!-- TODO -->
+For questions, open an issue or email Shahin Alom (`malom1@aggies.ncat.edu`) . <!-- TODO -->
 
 ## Reference
 
