@@ -184,9 +184,9 @@ The authors thank all current and former members of the Backman Laboratory who h
 the data used in this study.  The authors specifically thank Dr. Ali Daneshkhah for 
 generating the initial ground-truth annotations.
 
-## Contact
-
-For questions, open an issue or email Shahin Alom (`malom1@aggies.ncat.edu`) . <!-- TODO -->
+## Contact`
+For questions, comments or concerns, email  Shahin Alom (`malom1@aggies.ncat.edu`) or Sunil Kumar Gaire(`skgaire@ncat.edu`). <!-- TODO -->
+All requests will be answered, though not always right away.
 
 ## Reference
 
